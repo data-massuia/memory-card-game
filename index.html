@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Memory Match</h1>
+
+        <div class="scoreboard">
+            <div class="stat">
+                <span class="stat-label">Moves</span>
+                <span id="moves" class="stat-value">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Time</span>
+                <span id="timer" class="stat-value">0:00</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Rating</span>
+                <span id="stars" class="stat-value">⭐⭐⭐</span>
+            </div>
+        </div>
+
+        <!-- This is EMPTY on purpose! JavaScript will fill it with cards -->
+        <div id="game-board" class="game-board"></div>
+
+        <button id="restart-btn" class="restart-button">Restart Game</button>
+    </div>
+
+    <!-- Win modal — hidden until the player wins -->
+    <div id="win-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>You Won!</h2>
+            <p id="win-stats"></p>
+            <button id="play-again-btn" class="restart-button">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
